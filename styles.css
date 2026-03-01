@@ -1,0 +1,229 @@
+:root {
+  --bg: #0b0f14;
+  --card: #121a23;
+  --text: #e9f0f7;
+  --muted: #9fb0c2;
+  --accent: #6dd3fb;
+  --danger: #ff6b6b;
+  --ok: #7CFFB2;
+  --warn: #ffd166;
+  --border: rgba(255,255,255,0.08);
+  --shadow: 0 12px 30px rgba(0,0,0,0.35);
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(109,211,251,0.18), transparent 60%),
+              radial-gradient(900px 500px at 90% 10%, rgba(124,255,178,0.12), transparent 55%),
+              var(--bg);
+  color: var(--text);
+}
+
+.app {
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 18px 14px 40px;
+}
+
+.header {
+  padding: 14px 6px 10px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card {
+  margin-top: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), transparent 35%), var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  font-size: 18px;
+  padding: 14px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  outline: none;
+  color: var(--text);
+  background: rgba(0,0,0,0.25);
+}
+
+.input:focus {
+  border-color: rgba(109,211,251,0.55);
+  box-shadow: 0 0 0 4px rgba(109,211,251,0.15);
+}
+
+.results {
+  margin-top: 10px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.18);
+}
+
+.resultItem {
+  padding: 12px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  border-top: 1px solid var(--border);
+}
+.resultItem:first-child { border-top: none; }
+.resultItem:hover { background: rgba(255,255,255,0.05); }
+
+.resultName {
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.resultGroups {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: right;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(109,211,251,0.35);
+  background: rgba(109,211,251,0.14);
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover { background: rgba(109,211,251,0.20); }
+
+.btn-secondary {
+  border-color: var(--border);
+  background: rgba(255,255,255,0.06);
+}
+
+.meta {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.hidden { display: none; }
+
+.profileHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.profileName {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.updated {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.slots {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.slot {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: rgba(0,0,0,0.18);
+  padding: 12px;
+}
+
+.slotTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+
+.slotGroup {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.slotEta {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--accent);
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: rgba(255,255,255,0.06);
+}
+
+.badge.ok { border-color: rgba(124,255,178,0.35); background: rgba(124,255,178,0.12); }
+.badge.warn { border-color: rgba(255,209,102,0.35); background: rgba(255,209,102,0.12); }
+.badge.danger { border-color: rgba(255,107,107,0.35); background: rgba(255,107,107,0.12); }
+
+.slotLoc {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.small {
+  font-size: 12px;
+}

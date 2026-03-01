@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photos de groupe — Ton créneau</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title">Photos de groupe</div>
+      <div class="subtitle">Retrouve ton créneau (mise à jour en direct)</div>
+    </header>
+
+    <section class="card">
+      <label class="label" for="search">Je suis…</label>
+      <input id="search" class="input" type="text" placeholder="Prénom ou nom (ex: Camille, Durand…)" autocomplete="off" />
+      <div id="results" class="results" aria-live="polite"></div>
+
+      <div class="row">
+        <button id="clearBtn" class="btn btn-secondary" type="button">Effacer</button>
+        <button id="refreshBtn" class="btn" type="button">Rafraîchir</button>
+      </div>
+
+      <div class="meta">
+        <div id="statusLine">Chargement…</div>
+        <div class="hint">Astuce : si tu ne te trouves pas, vérifie l’orthographe ou demande à l’orga.</div>
+      </div>
+    </section>
+
+    <section id="profile" class="card hidden">
+      <div class="profileHead">
+        <div class="profileName" id="profileName"></div>
+        <div class="updated" id="updatedAt"></div>
+      </div>
+
+      <div id="slotsList" class="slots"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="small">
+        Données utilisées uniquement pour l’organisation du mariage.
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
