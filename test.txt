@@ -1,0 +1,57 @@
+const questions = [
+
+{question:"Dans quel pays les mariés ont passé 6 mois et auraient pu se croiser avant même de se connaître ?",answers:["Canada","Australie","Espagne","Italie"],correct:1},
+
+{question:"Dans quel cabinet de conseil Cupidon a-t-il frappé ?",answers:["Accenture","Velvet Consulting","Avisia","Deloitte"],correct:1},
+
+{question:"Dans quelle ville est née la mariée ?",answers:["Paris","Tremblay En France","Bondy","Saint Denis"],correct:1},
+
+{question:"Où vivent aujourd’hui les mariés ?",answers:["14 rue Paul Vaillant Couturier, 95100 Argenteuil","41 Cours de Vincennes, 75020 Paris","8 rue Arthur Rozier, 75019 Paris","9 rue Joseph Boussin, 35000 Rennes"],correct:1},
+
+{question:"Dans quel pays rêvent-ils de s’installer un jour ?",answers:["Canada","Australie","États-Unis","Italie"],correct:2},
+
+{question:"Dans quelle ville américaine Lorie a-t-elle vécu pendant 4 ans ?",answers:["Chicago","Cincinnati","Miami","Boston"],correct:1},
+
+{question:"À quel poste jouait Ronan sur le terrain de foot ?",answers:["Gardien","Défenseur","Milieu","Attaquant"],correct:2},
+
+{question:"Où Ronan aime-t-il le plus se ressourcer ?",answers:["Biarritz","Saint-Malo","Annecy","La Rochelle"],correct:1},
+
+{question:"Quelle est la nouvelle passion stratégique de Ronan ?",answers:["Jeux de Go","Poker","Les échecs","Sudoku"],correct:2},
+
+{question:"Où se sont déroulées les toutes premières vacances des mariés ?",answers:["Majorque","L'Aiguillon-sur-Mer","Ibiza","Nice"],correct:1},
+
+{question:"Quelle est la ville coup de cœur des mariés ?",answers:["Lisbonne","Matala","Rome","Santorin"],correct:1},
+
+{question:"Dans quel sport Lorie a-t-elle un niveau avancé et Ronan a passé son premier niveau ?",answers:["Surf","Plongée","Voile","Kitesurf"],correct:1},
+
+{question:"Quelle pâtisserie Ronan a-t-il réalisée (et ce fut la seule fois !) pour impressionner Lorie ?",answers:["Tiramisu","Fraisier","Éclair au chocolat","Macarons"],correct:1},
+
+{question:"Quel est le premier film que les mariés sont allés voir ensemble au cinéma ?",answers:["1917","J'accuse","Parasite","Le Chant du Loup"],correct:1},
+
+{question:"Quel surnom, né spontanément dans l’entourage des mariés, est utilisé pour les désigner tous les deux ?",answers:["Loran","Roli","Rolan","Loran et Roli"],correct:0},
+
+{question:"Qui appelle-t-on « les alcolytes », connus pour être inarrêtables lorsqu’ils sont tous les deux ?",answers:["Lorie et son beau-frère Clément","Ronan et sa belle-sœur Léa","Lorie et sa belle-sœur Nolwenn","Ronan et son beau-frère Quentin"],correct:0},
+
+{question:"Dans quelles organisations travaillent respectivement Lorie et Ronan ?",answers:["BNP Paribas / Capgemini","Action Contre La Faim / LVMH", "Fondation de France / Octo Technology", "UNICEF / Google"],correct:2},
+
+{question:"Quel est le petit-déjeuner fétiche du marié pour bien commencer la journée ?",answers:["Croissant et café","Omelette et bacon","Smoothie protéiné uniquement","Skyr, pommes, peanut butter et céréales"],correct:3},
+
+{question:"Quelle est la date officielle du début de la relation des mariés ?",answers:["12 janvier 2019","5 juin 2019","30 septembre 2019","19 novembre 2019"],correct:3},
+
+{question:"Où les mariés se sont-ils embrassés pour la toute première fois ?",answers:["Dans un parc à Paris","Sur le quai de la gare Saint-Lazare","Devant le cinéma","Au restaurant"],correct:1},
+
+{question:"Où Ronan a-t-il fait sa demande en mariage à Lorie ?",answers:["La Havane","Kingston","Bridgetown","Punta Cana"],correct:3},
+
+{question:"Quel type de danse Lorie a-t-elle pratiqué ?",answers:["Tango","Salsa","Hip-hop","Valse"],correct:1},
+
+{question:"Qu'est-ce que Ronan a oublié lors d'un roadtrip en Crète avec Lorie, et dont il s'est rendu compte à l'aéroport juste avant le décollage ?",answers:["Son portefeuille","Ses lunettes de soleil","Son téléphone","Son permis de conduire"],correct:3},
+
+{question:"Dans quel sport les mariés ont-ils suivi un cours collectif réservé uniquement aux enfants de moins de 10 ans ?",answers:["Natation","Tennis","Voile","Equitation"],correct:2},
+
+{question:"Quel est le jeu de société préféré de Lorie ?",answers:["Trivial Pursuit", "Scrabble","Cluedo","Monopoly"],correct:0},
+
+{question:"Quelle série TV a été le thème d'une surprise organisée par Lorie, pensant à tort que Ronan en était fan ?",answers:["The Witcher","Game of Thrones","Breaking Bad","Stranger Things"],correct:3},
+
+{question:"Quelle est la viennoiserie préférée de Lorie ?",answers:["Croissant","Pain au chocolat","Chausson aux pommes","Pain suisse"],correct:3},
+
+{question:"Dans quelle ville, lors d’un séminaire d’entreprise, les mariés se sont-ils parlé pour la première fois ?",answers:["Budapest","Prague","Berlin","Vienne"],correct:1}
